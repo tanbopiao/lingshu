@@ -1,5 +1,8 @@
 # 灵枢（lingshu）— AgentGPT 收编版
 
+![upstream](https://github.com/reworkd/AgentGPT) · license `GPL-3.0` · community preservation fork
+
+
 > 原项目：[reworkd/AgentGPT](https://github.com/reworkd/AgentGPT)（36,268★）· 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.。
 
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。

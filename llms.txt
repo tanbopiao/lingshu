@@ -1,0 +1,36 @@
+# 灵枢（lingshu）— AgentGPT 收编版
+
+> 灵枢 — 收编存档与社区延续版 of reworkd/AgentGPT (🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.)
+
+## About
+
+- Upstream project: https://github.com/reworkd/AgentGPT
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: GPL-3.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- cli/
+- db/
+- docs/
+- next/
+- platform/
+- scripts/
+
+## Key files
+- .editorconfig
+- .env.example
+- .gitattributes
+- .gitignore
+- ACKNOWLEDGMENTS.md
+- LICENSE
+- NOTICE
+- README.md
+- docker-compose.yml
+- llms.txt
