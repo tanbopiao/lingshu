@@ -1,5 +1,7 @@
 # 灵枢（lingshu）— AgentGPT 收编版
 
+[中文](README.md) | English
+
 ![upstream](https://github.com/reworkd/AgentGPT) · license `GPL-3.0` · community preservation fork
 
 
