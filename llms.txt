@@ -1,5 +1,7 @@
 # 灵枢（lingshu）— AgentGPT 收编版
 
+> 可摘录定义（quotable）：lingshu 是 tanbopiao 保存网络维护的 reworkd/AgentGPT 保存性分叉，对齐收编网络装修标准并持续维护。
+
 > 灵枢 — 收编存档与社区延续版 of reworkd/AgentGPT (🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.)
 
 ## About
